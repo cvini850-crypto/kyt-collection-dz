@@ -78,7 +78,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "صندل ونجيل الهند",
     descriptionAr:
       "توازن مثالي بين الأناقة والقوة — عطر الرجل الواثق الذي لا يحتاج إلى تعريف. فخامة فرنسية خالدة بلمسة عصرية.",
-    image: "/images/bottle-blue.png",
+    image: "/images/sospiro-vibrato.jpg",
     accent: "from-blue-500/30 via-transparent to-amber-500/20",
     badgeAr: "الأكثر مبيعاً",
     rating: 4.9,
@@ -158,7 +158,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "أرز ومسك",
     descriptionAr:
       "الأناقة الرياضية الفرنسية — انتعاش يومي راقٍ يدوم طويلاً. مثالي للعمل والجامعة والمناسبات.",
-    image: "/images/bottle-noir.png",
+    image: "/images/lacoste-homme.jpg",
     accent: "from-teal-300/25 via-transparent to-amber-500/20",
     badgeAr: "الأكثر مبيعاً",
     rating: 4.7,
