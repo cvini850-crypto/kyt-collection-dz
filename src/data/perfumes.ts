@@ -58,7 +58,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "أمبروكسان وخشب الأرز",
     descriptionAr:
       "الأيقونة الرجالية الأشهر عالمياً — انتعاش نهاري جريء يتحوّل ليلاً إلى غموض آسر. تركيز عالٍ وثبات يفوق 12 ساعة.",
-    image: "/images/dior-sauvage.jpg",
+    image: "/images/dior-sauvage.png",
     accent: "from-sky-400/30 via-transparent to-amber-500/20",
     badgeAr: "الأكثر مبيعاً",
     rating: 4.9,
@@ -78,7 +78,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "صندل ونجيل الهند",
     descriptionAr:
       "توازن مثالي بين الأناقة والقوة — عطر الرجل الواثق الذي لا يحتاج إلى تعريف. فخامة فرنسية خالدة بلمسة عصرية.",
-    image: "/images/sospiro-vibrato.jpg",
+    image: "/images/bleu-chanel.png",
     accent: "from-blue-500/30 via-transparent to-amber-500/20",
     badgeAr: "الأكثر مبيعاً",
     rating: 4.9,
@@ -98,7 +98,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "نجيل الهند وخشب الأرز",
     descriptionAr:
       "تحفة النيش التي غزت العالم — فوحان وحشي وثبات أسطوري. عطر النخبة لعشاق التميز الحقيقي.",
-    image: "/images/bottle-emerald.png",
+    image: "/images/bois-impérial.png",
     accent: "from-emerald-400/30 via-transparent to-amber-500/20",
     badgeAr: "نيش فاخر",
     rating: 5.0,
@@ -118,7 +118,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "مسك أبيض وعنبر",
     descriptionAr:
       "روح التايغر الأسطورية — قوة الحمضيات الملكية مع دفء العنبر. عطر الملوك والأثرياء حول العالم.",
-    image: "/images/bottle-amber.png",
+    image: "/images/luis-vuitton-tygar.png",
     accent: "from-amber-400/40 via-transparent to-yellow-600/20",
     badgeAr: "نيش فاخر",
     rating: 4.9,
@@ -138,7 +138,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "مسك أبيض وخشب الصندل",
     descriptionAr:
       "العشق في قارورة — مزيج الورد والفانيليا الأكثر طلباً من النساء. أنوثة طاغية تدوم من الصباح حتى المساء.",
-    image: "/images/bottle-rose.png",
+    image: "/images/mancera-rose-vanille.png",
     accent: "from-rose-400/30 via-transparent to-amber-500/20",
     badgeAr: "الأكثر مبيعاً",
     rating: 5.0,
@@ -158,7 +158,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "أرز ومسك",
     descriptionAr:
       "الأناقة الرياضية الفرنسية — انتعاش يومي راقٍ يدوم طويلاً. مثالي للعمل والجامعة والمناسبات.",
-    image: "/images/lacoste-homme.jpg",
+    image: "/images/lacoste-homme.png",
     accent: "from-teal-300/25 via-transparent to-amber-500/20",
     badgeAr: "الأكثر مبيعاً",
     rating: 4.7,
@@ -177,7 +177,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "مسك وطحالب",
     descriptionAr:
       "دفعة طاقة منعشة — عطر الشباب والحيوية. انفجار حمضي منعش مع قاعدة نظيفة تدوم طوال اليوم.",
-    image: "/images/bottle-blue.png",
+    image: "/images/lacoste-booster.png",
     accent: "from-lime-300/25 via-transparent to-amber-500/20",
     rating: 4.6,
     reviewsCount: 318,
@@ -195,7 +195,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "فانيليا ومسك",
     descriptionAr:
       "الانتعاش الاستوائي بلمسة ملكية — حلاوة الأناناس مع دفء الفانيليا. عطر صيفي لا يُقاوم.",
-    image: "/images/bottle-amber.png",
+    image: "/images/pineapple.png",
     accent: "from-yellow-300/30 via-transparent to-amber-500/20",
     rating: 4.7,
     reviewsCount: 289,
@@ -213,7 +213,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "باتشولي وشمع العسل",
     descriptionAr:
       "الجرأة الأنثوية في أبهى صورها — عسل دافئ وزهور بيضاء ساحرة. للمرأة التي تلفت كل الأنظار.",
-    image: "/images/bottle-rose.png",
+    image: "/images/scandal.png",
     accent: "from-pink-400/30 via-transparent to-amber-500/20",
     rating: 4.8,
     reviewsCount: 426,
@@ -231,7 +231,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "فانيليا وحبوب التونكا",
     descriptionAr:
       "روح الطيار المغامر — انتعاش جوي مع دفء شرقي. عطر الرجل الحر الذي يعشق السماء والمغامرة.",
-    image: "/images/bottle-noir.png",
+    image: "/images/le-mal-aviator.png",
     accent: "from-cyan-300/25 via-transparent to-amber-500/20",
     rating: 4.7,
     reviewsCount: 274,
@@ -249,7 +249,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "نجيل الهند وطحالب",
     descriptionAr:
       "الكلاسيكية البلاتينية الخالدة — أناقة راقية للرجل الأنيق. عطر الاجتماعات المهمة والمناسبات الراقية.",
-    image: "/images/bottle-blue.png",
+    image: "/images/chanel-platinum.png",
     accent: "from-slate-300/25 via-transparent to-amber-500/20",
     rating: 4.8,
     reviewsCount: 391,
@@ -267,7 +267,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "عنبر أسود وأونيكس",
     descriptionAr:
       "إصدار الأونيكس الأسود المحدود — قوة المنتصر بلمسة داكنة غامضة. للبطل الذي لا يعرف الهزيمة.",
-    image: "/images/bottle-noir.png",
+    image: "/images/invictus-onyx.png",
     accent: "from-violet-400/30 via-transparent to-amber-500/20",
     badgeAr: "جديد",
     rating: 4.8,
@@ -287,7 +287,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "مسك أبيض وعنبر",
     descriptionAr:
       "ألماسة دار كاجال الفرنسية — عطر نيش استثنائي يليق بالملكات. فخامة نادرة بثبات يتجاوز 24 ساعة.",
-    image: "/images/bottle-rose.png",
+    image: "/images/kajal-almaz.png",
     accent: "from-fuchsia-300/30 via-transparent to-amber-500/20",
     badgeAr: "نيش فاخر",
     rating: 5.0,
@@ -307,7 +307,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "تونكا وفانيليا داكنة",
     descriptionAr:
       "الإكسير الأقوى في عالم العطور — حلاوة العسل مع عمق التونكا. فوحان مرعب وثبات لأيام على الملابس.",
-    image: "/images/bottle-amber.png",
+    image: "/images/le-mal-élixir.png",
     accent: "from-orange-400/30 via-transparent to-amber-500/20",
     badgeAr: "الأكثر مبيعاً",
     rating: 4.9,
