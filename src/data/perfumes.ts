@@ -58,7 +58,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "أمبروكسان وخشب الأرز",
     descriptionAr:
       "الأيقونة الرجالية الأشهر عالمياً — انتعاش نهاري جريء يتحوّل ليلاً إلى غموض آسر. تركيز عالٍ وثبات يفوق 12 ساعة.",
-    image: "/images/bottle-noir.png",
+    image: "/images/dior-sauvage.jpg",
     accent: "from-sky-400/30 via-transparent to-amber-500/20",
     badgeAr: "الأكثر مبيعاً",
     rating: 4.9,
