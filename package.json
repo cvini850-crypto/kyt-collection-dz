@@ -29,4 +29,8 @@
     "tailwindcss": "4.1.17",
     "typescript": "5.9.3"
   }
+},
+  "overrides": {
+    "@babel/code-frame": "7.26.2"
+  }
 }
