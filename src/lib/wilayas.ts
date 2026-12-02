@@ -60,9 +60,9 @@ export const WILAYAS: { code: string; name: string }[] = [
 ];
 
 export const STORE = {
-  phone: "0555123456",
-  phoneDisplay: "55 12 34 56 05",
-  whatsapp: "https://wa.me/213555123456?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20KYT%20COLLECTION",
-  addressAr: "شارع الاستقلال، وسط مدينة سطيف، ولاية سطيف 19000، الجزائر",
+  phone: "560284189",
+  phoneDisplay: "560284189",
+  whatsapp: "https://wa.me/213560284189?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20KYT%20COLLECTION",
+  addressAr: "الهضاب، وسط مدينة سطيف، ولاية سطيف 19000، الجزائر",
   hoursAr: "السبت – الخميس: 9:00 صباحاً – 8:00 مساءً • الجمعة: 2:00 – 8:00 مساءً",
 };
