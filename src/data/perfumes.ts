@@ -296,7 +296,7 @@ export const PERFUMES: Perfume[] = [
   },
   {
     slug: "le-male-elixir",
-    nameLatin: "Le Male Elixir",
+    nameLatin: "le male elixir",
     nameAr: "لو مال إليكسير",
     tagAr: "رجالي",
     categories: ["men"],
@@ -307,7 +307,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "تونكا وفانيليا داكنة",
     descriptionAr:
       "الإكسير الأقوى في عالم العطور — حلاوة العسل مع عمق التونكا. فوحان مرعب وثبات لأيام على الملابس.",
-    image: "/images/Le-Male-Elixir.jpg",
+    image: "/images/le-male-elixir.jpg",
     accent: "from-orange-400/30 via-transparent to-amber-500/20",
     badgeAr: "الأكثر مبيعاً",
     rating: 4.9,
