@@ -177,7 +177,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "مسك وطحالب",
     descriptionAr:
       "دفعة طاقة منعشة — عطر الشباب والحيوية. انفجار حمضي منعش مع قاعدة نظيفة تدوم طوال اليوم.",
-    image: "/images/lacoste-booster.jpg",
+    image: "/images/Lacoste-booster.jpg",
     accent: "from-lime-300/25 via-transparent to-amber-500/20",
     rating: 4.6,
     reviewsCount: 318,
@@ -231,7 +231,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "فانيليا وحبوب التونكا",
     descriptionAr:
       "روح الطيار المغامر — انتعاش جوي مع دفء شرقي. عطر الرجل الحر الذي يعشق السماء والمغامرة.",
-    image: "/images/le-mal-aviator.jpg",
+    image: "/images/Le-Mal-Aviator.jpg",
     accent: "from-cyan-300/25 via-transparent to-amber-500/20",
     rating: 4.7,
     reviewsCount: 274,
@@ -249,7 +249,7 @@ export const PERFUMES: Perfume[] = [
     notesBase: "نجيل الهند وطحالب",
     descriptionAr:
       "الكلاسيكية البلاتينية الخالدة — أناقة راقية للرجل الأنيق. عطر الاجتماعات المهمة والمناسبات الراقية.",
-    image: "/images/chanel-platinum.jpg",
+    image: "/images/chanel-platinum-égoiste.jpg",
     accent: "from-slate-300/25 via-transparent to-amber-500/20",
     rating: 4.8,
     reviewsCount: 391,
